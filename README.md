@@ -1,6 +1,6 @@
-# Turkish Crossword — Privacy & Support Website
+# Bilgeç — Privacy & Support Website
 
-A minimal, Apple-style privacy policy and support page for the **Turkish Crossword** iOS app. Built with vanilla HTML, CSS, and JavaScript. Designed for GitHub Pages hosting.
+A minimal, Apple-style privacy policy and support page for the **Bilgeç** iOS app. Built with vanilla HTML, CSS, and JavaScript. Designed for GitHub Pages hosting.
 
 ## Features
 
@@ -31,7 +31,7 @@ A minimal, Apple-style privacy policy and support page for the **Turkish Crosswo
 ### Step 1: Create a GitHub Repository
 
 1. Go to [github.com/new](https://github.com/new)
-2. Name it (e.g., `cengel-bulmaca-web`)
+2. Name it (e.g., `bilgec-web`)
 3. Set to **Public**
 4. Do **NOT** initialize with README (we already have one)
 
@@ -84,7 +84,7 @@ Edit both attributes to change the content in both languages.
 
 ### Change App Name
 
-Search for "Turkish Crossword" in `index.html` and replace.
+Search for "Bilgeç" in `index.html` and replace.
 
 ---
 
